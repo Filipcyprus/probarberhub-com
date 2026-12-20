@@ -26,7 +26,7 @@ export const config = {
 
   // Prefilled message used when a visitor taps a WhatsApp button.
   whatsappDefaultMessage:
-    "Hello ROVRA Cyprus, I'm a professional and I'd like to check availability and trade details for:",
+    "Hello ROVRA Cyprus, I'm a professional and I'd like to check availability and price for:",
 } as const
 
 // Build a wa.me link with an optional product-specific message.

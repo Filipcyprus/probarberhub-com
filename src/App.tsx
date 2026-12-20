@@ -80,7 +80,7 @@ function AnnouncementBar() {
       <div className="container announce__inner">
         <span>★ {config.role.toUpperCase()}</span>
         <span className="announce__sep">·</span>
-        <span>TRADE ENQUIRIES — WHATSAPP OR CALL</span>
+        <span>FOR PROFESSIONAL BARBERS — WHATSAPP OR CALL</span>
       </div>
     </div>
   )
@@ -311,7 +311,7 @@ function ProductsPage() {
       <PageHero
         eyebrow="Catalogue"
         title="Shop the range"
-        sub="Tap any product to request stock & trade terms — we reply on WhatsApp. No public pricing."
+        sub="Tap any product to check availability and price — we reply on WhatsApp. No public pricing."
       />
       <section className="section">
         <div className="container">
@@ -366,9 +366,9 @@ function DistributorPage() {
   return (
     <>
       <PageHero
-        eyebrow="Trade & wholesale"
-        title="Become a ROVRA stockist"
-        sub="The official, exclusive ROVRA distributor for Cyprus — supplying barbershops, salons, academies and resellers."
+        eyebrow="For professionals"
+        title="ROVRA for professional barbers"
+        sub="The official, exclusive ROVRA distributor for Cyprus — for barbers and salons who want exceptional results."
       />
       <section className="section">
         <DistributorBlock />
@@ -409,7 +409,7 @@ function AboutPage() {
               manufacturer warranty — held in local stock so you don't wait on overseas shipping.
             </p>
             <p>
-              We work trade-only: barbershops, salons, academies and resellers. Pricing is shared
+              We sell to professionals only: barbers and salons who use the tools in their own work. Pricing is shared
               privately, and availability is always one WhatsApp message or phone call away.
             </p>
           </Reveal>
@@ -438,7 +438,7 @@ function ContactPage() {
     <>
       <PageHero
         eyebrow="Get in touch"
-        title="Check stock & trade terms"
+        title="Check availability & price"
         sub="No online checkout — reach us directly and we'll sort availability for you."
       />
       <section className="section">
@@ -454,8 +454,8 @@ function ContactPage() {
               <p>{config.city}</p>
             </div>
             <div>
-              <h4>Trade only</h4>
-              <p>Barbershops · Salons · Academies · Resellers</p>
+              <h4>Professionals only</h4>
+              <p>Barbers · Barbershops · Salons</p>
             </div>
           </div>
         </div>

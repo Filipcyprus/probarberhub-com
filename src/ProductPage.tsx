@@ -99,7 +99,7 @@ export function ProductPage() {
               ))}
             </div>
 
-            <div className="pdp__notice">No public pricing — request stock &amp; trade terms below.</div>
+            <div className="pdp__notice">No public pricing — check availability and price below.</div>
 
             <div className="pdp__actions">
               <a

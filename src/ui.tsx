@@ -93,8 +93,8 @@ export function PageHero({
 /* -------- Trust bar -------- */
 const trust = [
   { k: '100% Authentic', v: 'Genuine ROVRA stock, sealed & warrantied' },
-  { k: 'Local Stock', v: 'Held in Cyprus for fast trade supply' },
-  { k: 'Trade Pricing', v: 'Wholesale terms shared privately' },
+  { k: 'Local Stock', v: 'Held in Cyprus, ready when you need it' },
+  { k: 'Pro Pricing', v: 'For professionals, shared privately' },
   { k: 'Expert Support', v: 'Spares & after-sales, one message away' },
 ]
 
@@ -241,8 +241,8 @@ const perks = [
     body: 'We are the sole authorised ROVRA distributor in Cyprus — every tool is genuine, sealed and backed by manufacturer warranty.',
   },
   {
-    title: 'Trade pricing',
-    body: 'Wholesale terms for barbershops, salons, academies and resellers. Prices are shared privately on request, never listed publicly.',
+    title: 'Professional pricing',
+    body: 'For barbers and salons who use the tools in their own work. Prices are shared privately on request, never listed publicly.',
   },
   {
     title: 'Local stock & fast supply',
@@ -261,12 +261,12 @@ export function DistributorBlock() {
         <SectionHead
           eyebrow="Why partner with us"
           title="The official ROVRA channel in Cyprus"
-          sub="Built for professionals — supplied wholesale, priced privately, supported locally."
+          sub="Built for professionals — priced privately, supported locally."
           align="left"
         />
         <div className="dist__actions">
           <a className="btn btn--neon btn--lg" href={waLink()} target="_blank" rel="noreferrer">
-            <WhatsAppIcon className="btn__icon" /> Open a trade account
+            <WhatsAppIcon className="btn__icon" /> Open a professional account
           </a>
           <a className="btn btn--outline-dark btn--lg" href={telLink()}>
             <PhoneIcon className="btn__icon" /> {config.phoneDisplay}
@@ -342,8 +342,8 @@ export function CtaBand() {
     <section className="ctaband">
       <div className="container ctaband__inner">
         <div>
-          <h2>Ready to stock ROVRA?</h2>
-          <p>Message us for availability, the full catalogue and trade terms in Cyprus.</p>
+          <h2>Ready to cut with ROVRA?</h2>
+          <p>Professional tools for barbers who want exceptional results. Message us for availability and prices.</p>
         </div>
         <div className="ctaband__actions">
           <a className="btn btn--dark btn--lg" href={waLink()} target="_blank" rel="noreferrer">
