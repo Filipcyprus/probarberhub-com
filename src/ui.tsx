@@ -324,8 +324,8 @@ export function PerfumeBand() {
       <div className="container perfume__inner">
         <div>
           <span className="eyebrow eyebrow--neon">Dubai Aromas</span>
-          <h2>Want to stock Arabic perfumes in your barbershop?</h2>
-          <p>Call us, or visit dubaiaromas.cy to see the range.</p>
+          <h2>Want to try our Arabic perfumes before you buy?</h2>
+          <p>Call us and we'll pass by your barbershop. See the range at dubaiaromas.cy.</p>
         </div>
         <div className="perfume__actions">
           <a className="btn btn--neon btn--lg" href="https://dubaiaromas.cy" target="_blank" rel="noreferrer">
