@@ -879,3 +879,22 @@ img { display: block; max-width: 100%; }
   .dist__grid { grid-template-columns: 1fr; }
   .hero__actions .btn, .featured__actions .btn { width: 100%; }
 }
+
+/* ---------------- Arabic perfumes strip ---------------- */
+.perfume { background: var(--black); color: var(--text-light); }
+.perfume__inner {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 30px;
+  flex-wrap: wrap;
+  padding-top: clamp(40px, 6vw, 64px);
+  padding-bottom: clamp(40px, 6vw, 64px);
+}
+.perfume__inner > div:first-child { flex: 1 1 420px; }
+.perfume h2 { font-size: clamp(1.6rem, 3.2vw, 2.4rem); max-width: 620px; }
+.perfume p { margin-top: 10px; color: var(--muted-light); }
+.perfume__actions { display: flex; gap: 14px; flex-wrap: wrap; }
+@media (max-width: 480px) {
+  .perfume__actions .btn { width: 100%; }
+}

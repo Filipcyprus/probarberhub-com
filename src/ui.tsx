@@ -314,6 +314,29 @@ export function ContactBlock() {
 }
 
 /* -------- CTA band -------- */
+/* Arabic perfumes, supplied through our sister site */
+export function PerfumeBand() {
+  return (
+    <section className="perfume">
+      <div className="container perfume__inner">
+        <div>
+          <span className="eyebrow eyebrow--neon">Dubai Aromas</span>
+          <h2>Want to stock Arabic perfumes in your barbershop?</h2>
+          <p>Call us, or visit dubaiaromas.cy to see the range.</p>
+        </div>
+        <div className="perfume__actions">
+          <a className="btn btn--neon btn--lg" href="https://dubaiaromas.cy" target="_blank" rel="noreferrer">
+            Visit dubaiaromas.cy
+          </a>
+          <a className="btn btn--outline-light btn--lg" href={telLink()}>
+            <PhoneIcon className="btn__icon" /> Call us
+          </a>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 export function CtaBand() {
   return (
     <section className="ctaband">

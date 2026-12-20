@@ -23,6 +23,7 @@ import {
   DistributorBlock,
   ContactBlock,
   CtaBand,
+  PerfumeBand,
 } from './ui'
 import { ProductPage } from './ProductPage'
 
@@ -286,6 +287,7 @@ function Home() {
         </div>
       </section>
       <Featured />
+      <PerfumeBand />
       <CtaBand />
     </>
   )
