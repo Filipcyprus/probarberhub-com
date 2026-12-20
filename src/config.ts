@@ -21,8 +21,8 @@ export const config = {
   phoneTel: '+35795742890',
 
   email: 'contact@rovra.cy',
-  city: 'Nicosia, Cyprus',
-  hours: 'Call anytime, just please respect sleeping hours',
+  city: 'Panepistimiou 20, Aglantzia 2109, Nicosia, Cyprus',
+  hours: 'Phone and WhatsApp, at reasonable hours',
 
   // Prefilled message used when a visitor taps a WhatsApp button.
   whatsappDefaultMessage:
