@@ -9,6 +9,9 @@ export const config = {
   region: 'Cyprus',
   legalName: 'ROVRA Cyprus',
   company: 'Altifil Holdings Ltd', // registered company behind the site
+  regNo: 'HE495984',
+  vatNo: '60428421D',
+  registeredOffice: 'Panagioti Christodoulou 12, 5510 Avgorou, Cyprus',
   tagline: 'Precision. Power. Performance.',
   role: 'Official Exclusive Distributor in Cyprus',
 

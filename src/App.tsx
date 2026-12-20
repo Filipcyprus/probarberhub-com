@@ -452,7 +452,7 @@ function ContactPage() {
               <p>{config.hours}</p>
             </div>
             <div>
-              <h4>Location</h4>
+              <h4>Our shop</h4>
               <p>{config.city}</p>
             </div>
             <div>
@@ -526,6 +526,8 @@ function Footer() {
       <div className="container footer__fine">
         © {new Date().getFullYear()} {config.legalName}, operated by {config.company}. ROVRA is a trademark of its respective owner.
         Independent authorised distributor for Cyprus.
+        <br />
+        {config.company} · Registered in Cyprus, no. {config.regNo} · VAT no. {config.vatNo} · Registered office: {config.registeredOffice}
       </div>
     </footer>
   )
