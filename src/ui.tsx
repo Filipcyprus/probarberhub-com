@@ -1,7 +1,7 @@
 import { useEffect, useRef, useState, type ReactNode } from 'react'
 import { Link } from 'react-router-dom'
 import { config, waLink, telLink } from './config'
-import { categories, type Product } from './data'
+import { categories, products, type Product } from './data'
 import { WhatsAppIcon, PhoneIcon } from './icons'
 
 /* -------- Reveal on scroll -------- */
@@ -124,7 +124,10 @@ export function CategoryGrid({ dark = true }: { dark?: boolean }) {
               <img src={c.image} alt={c.name} loading="lazy" />
             </div>
             <div className="cat__label">
-              <h3>{c.name}</h3>
+              <h3>
+                {c.name}
+                <sup className="cat__count">{products.filter((p) => p.category === c.id).length}</sup>
+              </h3>
               <span className="cat__arrow">→</span>
             </div>
           </Link>
@@ -136,11 +139,11 @@ export function CategoryGrid({ dark = true }: { dark?: boolean }) {
 
 /* -------- Featured product -------- */
 const featuredSpecs = [
-  '10,000 RPM brushless motor',
-  'DLC-coated precision cutting blade',
-  'Long-run lithium battery',
-  'Fast USB-C charging',
-  'Fine-tune fade lever',
+  'Vector motor, up to 10,000 RPM',
+  'Faper blade, 0.3 to 1.0 mm',
+  '5-click length lever',
+  'About 120 minutes per charge',
+  'Aluminium lower body',
 ]
 
 export function Featured() {
@@ -155,8 +158,8 @@ export function Featured() {
           <h2 className="featured__title">Precision. Power. Performance.</h2>
           <p className="featured__name">ROVRA Supercut Clipper — 10,000 RPM</p>
           <p className="featured__desc">
-            The flagship fade machine. High-RPM power, a razor-fine blade and all-day battery,
-            available in black, yellow and lime finishes.
+            The flagship fade machine: a quiet high-speed motor, a Faper blade and a lever that
+            steps the length as you work. Available in lime, black and white.
           </p>
           <ul className="featured__specs">
             {featuredSpecs.map((s) => (
