@@ -25,6 +25,7 @@ import {
   CtaBand,
   PerfumeBand,
   WhyUs,
+  GreeceBand,
 } from './ui'
 import { ProductPage } from './ProductPage'
 
@@ -82,6 +83,8 @@ function AnnouncementBar() {
         <span>★ {config.role.toUpperCase()}</span>
         <span className="announce__sep">·</span>
         <span>FOR PROFESSIONAL BARBERS — WHATSAPP OR CALL</span>
+        <span className="announce__sep">·</span>
+        <span className="announce__gr">WE SHIP TO GREECE</span>
       </div>
     </div>
   )
@@ -276,6 +279,7 @@ function Home() {
     <>
       <HeroCarousel />
       <TrustBar />
+      <GreeceBand />
       <section className="section section--paper">
         <div className="container">
           <SectionHead eyebrow="The range" title="Shop by category" />
@@ -462,6 +466,7 @@ function ContactPage() {
           </div>
         </div>
       </section>
+      <GreeceBand />
     </>
   )
 }

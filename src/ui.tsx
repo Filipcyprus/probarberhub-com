@@ -317,6 +317,32 @@ export function ContactBlock() {
 }
 
 /* -------- CTA band -------- */
+/* Shipping to Greece, with the BoxNow loss limit */
+export function GreeceBand() {
+  return (
+    <section className="greece">
+      <div className="container greece__inner">
+        <div className="greece__main">
+          <span className="eyebrow">Delivery to Greece</span>
+          <h2>We ship to Greece</h2>
+          <p>Professional barbers in Greece can order ROVRA from us, delivered by BoxNow.</p>
+          <a className="btn btn--neon btn--lg" href={waLink('delivery to Greece')} target="_blank" rel="noreferrer">
+            <WhatsAppIcon className="btn__icon" /> Order to Greece
+          </a>
+        </div>
+        <div className="greece__terms">
+          <h3>Shipping terms for Greece</h3>
+          <p>
+            If a parcel sent with BoxNow is lost, we can only refund up to €100 of its value, due to BoxNow’s
+            terms and conditions.
+          </p>
+          <p>Please consider this before placing an order worth more than €100.</p>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 /* Why barbers buy from us */
 const reasons = [
   { k: '5-star customer service', v: 'Quick answers, honest advice and real help after you buy.' },
