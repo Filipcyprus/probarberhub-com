@@ -407,7 +407,7 @@ function AboutPage() {
             </p>
             <p>
               As the <strong>official exclusive distributor in {config.region}</strong>, we bring the
-              full ROVRA range to local professionals. Every item is genuine, sealed and backed by
+              full ROVRA range to local professionals. Every item is backed by
               manufacturer warranty — held in local stock so you don't wait on overseas shipping.
             </p>
             <p>

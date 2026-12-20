@@ -92,7 +92,7 @@ export function PageHero({
 
 /* -------- Trust bar -------- */
 const trust = [
-  { k: '100% Authentic', v: 'Genuine ROVRA stock, sealed & warrantied' },
+  { k: 'Try Before You Buy', v: 'We pass by so you can test the tools' },
   { k: 'Local Stock', v: 'Held in Cyprus, ready when you need it' },
   { k: 'Pro Pricing', v: 'For professionals, shared privately' },
   { k: 'Expert Support', v: 'Spares & after-sales, one message away' },
@@ -241,7 +241,7 @@ export function ProductGrid({ items }: { items: Product[] }) {
 const perks = [
   {
     title: 'Exclusive & official',
-    body: 'We are the sole authorised ROVRA distributor in Cyprus — every tool is genuine, sealed and backed by manufacturer warranty.',
+    body: 'We are the sole authorised ROVRA distributor in Cyprus — every tool comes with manufacturer warranty.',
   },
   {
     title: 'Professional pricing',
