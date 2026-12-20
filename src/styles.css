@@ -1024,3 +1024,11 @@ h1, h2, h3, h4 { text-transform: none; font-weight: 600; letter-spacing: -0.02em
 .greece__terms { border: 0; border-radius: 0; padding: 0; margin-top: 14px; max-width: 560px; }
 .greece__terms summary { cursor: pointer; width: fit-content; font-size: 0.7rem; color: #a9a9a9; text-decoration: underline; }
 .greece__terms p { color: #bdbdbd; font-size: 0.72rem; margin: 8px 0 0; }
+
+/* closed phone menu must not catch taps: its category links were invisible but clickable */
+@media (max-width: 760px) {
+  .nav__links { visibility: hidden; transition: opacity 0.2s, transform 0.2s, visibility 0.2s; }
+  .nav__links.is-open { visibility: visible; }
+  .nav__droppanel,
+  .nav__drop:hover .nav__droppanel { visibility: inherit; pointer-events: inherit; transform: none; }
+}
