@@ -72,7 +72,7 @@ export const categories: Category[] = [
   { id: 'scissors', name: 'Scissors', blurb: 'Barber shear sets for cutting and texturising.', image: img('scissors-student.png') },
   { id: 'capes', name: 'Barber Capes', blurb: 'Durable, stain-resistant capes in multiple finishes.', image: img('capes-black.jpg') },
   { id: 'blades', name: 'Blades & Razors', blurb: 'Replacement blades, half blades and straight razors.', image: img('razors-gold.png') },
-  { id: 'accessories', name: 'Accessories', blurb: 'Combs, brushes, mats, cases, care kits and everyday spares.', image: img('acc-combs-brushes.jpg') },
+  { id: 'accessories', name: 'Accessories', blurb: 'Combs, brushes, mats, cases, care kits and everyday spares.', image: img('acc-comb-green.jpg') },
 ]
 
 export const products: Product[] = [
