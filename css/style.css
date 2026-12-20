@@ -1,4 +1,4 @@
-/* ProBarberHub — B2B barber & salon wholesale
+/* Rovra — B2B barber & salon wholesale
    Black-framed B2B portal: black header, sidebar and bands around white content,
    red kept as a sparing accent, hairline borders, tight corners. */
 
@@ -820,3 +820,8 @@ body[data-page="product"] .page-header { text-align:left; background:var(--bg-so
 /* floating WhatsApp button */
 .fab { position:fixed; right:18px; bottom:18px; z-index:180; width:56px; height:56px; border-radius:50%; background:var(--brand); color:var(--brand-on); display:flex; align-items:center; justify-content:center; box-shadow:0 10px 30px rgba(194,240,0,.45); transition:transform .2s ease; }
 .fab:hover { transform:scale(1.08); }
+
+/* Rovra wordmark: wide logo, so it is sized by a small height */
+.topbar-logo img { height:28px; width:auto; }
+.site-footer .topbar-logo img { height:26px; filter:brightness(0) invert(1); }
+@media (max-width:800px) { .topbar-logo img { height:22px; } }

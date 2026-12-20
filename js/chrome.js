@@ -37,7 +37,7 @@
           </button>
         </form>
       </div>
-      <a href="index.html" class="topbar-logo"><img src="assets/logo.png" alt="ProBarberHub" width="180" height="86"></a>
+      <a href="index.html" class="topbar-logo"><img src="assets/rovra-logo.png" alt="Rovra" width="140" height="24"></a>
       <div class="topbar-actions">
         <a class="tool-btn tool-btn-secondary" href="contact.html">
           <span class="label">Trade Account</span>
@@ -73,7 +73,7 @@
         <a href="contact.html" data-nav="contact">Contact</a>
       </div>
       <div class="sidebar-cta">
-        <a href="#" class="btn btn-red btn-block btn-sm" data-whatsapp="Hi, I'd like to open a wholesale account with ProBarberHub. Can you share pricing and terms?">WhatsApp Us</a>
+        <a href="#" class="btn btn-red btn-block btn-sm" data-whatsapp="Hi, I'd like to open a wholesale account with Rovra. Can you share pricing and terms?">WhatsApp Us</a>
       </div>
     </div>
   `;
@@ -82,7 +82,7 @@
     <div class="container">
       <div class="footer-grid">
         <div>
-          <a href="index.html" class="topbar-logo"><img src="assets/logo.png" alt="ProBarberHub" width="170" height="82"></a>
+          <a href="index.html" class="topbar-logo"><img src="assets/rovra-logo.png" alt="Rovra" width="150" height="26"></a>
           <p style="color:#9a9ba3;font-size:.88rem;max-width:300px;">Cyprus's B2B wholesale supplier for barbershops &amp; salons. 1,300+ professional products, 35+ brands, island-wide delivery.</p>
           <p style="color:#6d6e77;font-size:.8rem;margin-top:10px;">Trade customers only — professional barbershops &amp; grooming businesses.</p>
         </div>
@@ -101,7 +101,7 @@
             <li><a href="contact.html">Open a Wholesale Account</a></li>
             <li><a href="contact.html">Request Pricing</a></li>
             <li><a href="test-visit.html">Request Product Test Visit</a></li>
-            <li><a href="#" data-whatsapp="Hi, I'd like to open a wholesale account with ProBarberHub.">WhatsApp Us</a></li>
+            <li><a href="#" data-whatsapp="Hi, I'd like to open a wholesale account with Rovra.">WhatsApp Us</a></li>
           </ul>
         </div>
         <div>
@@ -115,7 +115,7 @@
         </div>
       </div>
       <div class="footer-bottom">
-        <span>© <span id="year"></span> ProBarberHub. Nicosia, Cyprus. B2B wholesale only.</span>
+        <span>© <span id="year"></span> Rovra. Nicosia, Cyprus. B2B wholesale only.</span>
         <span>Prices and stock confirmed on inquiry.</span>
       </div>
     </div>
@@ -133,7 +133,7 @@
   if (fEl) fEl.innerHTML = footer;
 
   document.body.insertAdjacentHTML('beforeend', `
-    <a class="fab" href="#" aria-label="Chat on WhatsApp" data-whatsapp="Hi, I'm interested in ordering from ProBarberHub. Can you share availability and wholesale pricing?">
+    <a class="fab" href="#" aria-label="Chat on WhatsApp" data-whatsapp="Hi, I'm interested in ordering from Rovra. Can you share availability and wholesale pricing?">
       <svg width="30" height="30" viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M17.5 14.4c-.3-.15-1.7-.83-1.96-.93-.26-.1-.45-.14-.64.15-.19.28-.73.92-.9 1.11-.16.19-.33.21-.62.07-.29-.15-1.22-.45-2.32-1.43-.86-.76-1.44-1.7-1.6-1.99-.17-.29-.02-.44.13-.59.13-.13.29-.34.43-.5.15-.17.19-.29.29-.48.1-.19.05-.36-.02-.5-.07-.15-.64-1.55-.88-2.12-.23-.55-.47-.48-.64-.49h-.55c-.19 0-.5.07-.76.36-.26.29-1 .98-1 2.38s1.02 2.76 1.17 2.95c.14.19 2.02 3.08 4.9 4.32.68.29 1.21.47 1.63.6.68.22 1.31.19 1.8.11.55-.08 1.7-.69 1.94-1.36.24-.67.24-1.24.17-1.36-.07-.12-.26-.19-.55-.34z"/><path d="M12 2C6.48 2 2 6.48 2 12c0 1.77.46 3.43 1.27 4.88L2 22l5.25-1.38A9.94 9.94 0 0 0 12 22c5.52 0 10-4.48 10-10S17.52 2 12 2zm0 18.2c-1.6 0-3.09-.44-4.37-1.2l-.31-.18-3.11.82.83-3.03-.2-.32A8.13 8.13 0 0 1 3.8 12c0-4.52 3.68-8.2 8.2-8.2s8.2 3.68 8.2 8.2-3.68 8.2-8.2 8.2z"/></svg>
     </a>
   `);
@@ -153,7 +153,7 @@
         <button class="entry-modal-x" data-entry-close aria-label="Close">&times;</button>
         <span class="entry-modal-tag">Trade customers only</span>
         <h2 id="entry-modal-title">Do you have a barbershop or salon?</h2>
-        <p>ProBarberHub supplies professional barbershops &amp; salons across Cyprus at real wholesale prices. Open a trade account — or have us pass by your shop so you can test our products first.</p>
+        <p>Rovra supplies professional barbershops &amp; salons across Cyprus at real wholesale prices. Open a trade account — or have us pass by your shop so you can test our products first.</p>
         <div class="entry-modal-actions">
           <a href="contact.html" class="btn btn-red btn-block">Open a Trade Account</a>
           <a href="test-visit.html" class="btn btn-dark btn-block">Request a Product-Test Visit</a>

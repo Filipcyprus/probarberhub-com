@@ -106,7 +106,7 @@ function initSearch() {
 }
 function initGenericWhatsAppButtons() {
   document.querySelectorAll('[data-whatsapp]').forEach(el => {
-    const msg = el.getAttribute('data-whatsapp') || "Hi, I'm interested in ordering barber products from ProBarberHub. Can you share availability and wholesale pricing?";
+    const msg = el.getAttribute('data-whatsapp') || "Hi, I'm interested in ordering barber products from Rovra. Can you share availability and wholesale pricing?";
     el.href = whatsappLink(msg);
     el.target = '_blank';
     el.rel = 'noopener';

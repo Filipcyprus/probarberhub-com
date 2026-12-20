@@ -6,15 +6,15 @@
   if (!id) { root.innerHTML = notFound(); return; }
 
   Promise.all([
-    fetch('data/products.json?v=60').then(r => r.json()),
-    fetch('data/brands.json?v=60').then(r => r.json()),
+    fetch('data/products.json?v=61').then(r => r.json()),
+    fetch('data/brands.json?v=61').then(r => r.json()),
   ]).then(([products, brands]) => {
     PBH.registerProducts(products);
     const p = products.find(x => x.id === id);
     if (!p) { root.innerHTML = notFound(); return; }
     const brand = brands.find(b => b.id === p.brandId);
 
-    document.getElementById('doc-title').textContent = `${p.name} — ${p.brandName} | ProBarberHub`;
+    document.getElementById('doc-title').textContent = `${p.name} — ${p.brandName} | Rovra`;
     document.getElementById('doc-desc').setAttribute('content', (p.description || '').slice(0, 155));
     document.getElementById('bc-name').textContent = p.name;
 
