@@ -317,6 +317,41 @@ export function ContactBlock() {
 }
 
 /* -------- CTA band -------- */
+/* Why barbers buy from us */
+const reasons = [
+  { k: '5-star customer service', v: 'Quick answers, honest advice and real help after you buy.' },
+  { k: 'Call the owner', v: 'No call centre. You speak to the owner directly.' },
+  { k: 'Always with you', v: 'We stay with you for spares, after-sales and anything you need.' },
+  { k: 'Contact us anytime', v: 'Call or send a WhatsApp message whenever it suits you.' },
+]
+
+export function WhyUs() {
+  return (
+    <section className="section why">
+      <div className="container">
+        <SectionHead eyebrow="Why ROVRA Cyprus" title="What makes us great?" />
+        <div className="why__stars" aria-hidden="true">★★★★★</div>
+        <div className="why__grid">
+          {reasons.map((r) => (
+            <div className="why__card" key={r.k}>
+              <h3>{r.k}</h3>
+              <p>{r.v}</p>
+            </div>
+          ))}
+        </div>
+        <div className="why__actions">
+          <a className="btn btn--neon btn--lg" href={telLink()}>
+            <PhoneIcon className="btn__icon" /> Call the owner
+          </a>
+          <a className="btn btn--outline-dark btn--lg" href={waLink()} target="_blank" rel="noreferrer">
+            <WhatsAppIcon className="btn__icon" /> WhatsApp us
+          </a>
+        </div>
+      </div>
+    </section>
+  )
+}
+
 /* Arabic perfumes, supplied through our sister site */
 export function PerfumeBand() {
   return (
@@ -324,8 +359,8 @@ export function PerfumeBand() {
       <div className="container perfume__inner">
         <div>
           <span className="eyebrow eyebrow--neon">Dubai Aromas</span>
-          <h2>Want to try our Arabic perfumes before you buy?</h2>
-          <p>Call us and we'll pass by your barbershop. See the range at dubaiaromas.cy.</p>
+          <h2>Want to stock Arabic perfumes in your barbershop?</h2>
+          <p>Call us, or visit dubaiaromas.cy to see the range.</p>
         </div>
         <div className="perfume__actions">
           <a className="btn btn--neon btn--lg" href="https://dubaiaromas.cy" target="_blank" rel="noreferrer">
@@ -345,8 +380,8 @@ export function CtaBand() {
     <section className="ctaband">
       <div className="container ctaband__inner">
         <div>
-          <h2>Ready to cut with ROVRA?</h2>
-          <p>Professional tools for barbers who want exceptional results. Message us for availability and prices.</p>
+          <h2>Want to try ROVRA tools before you buy?</h2>
+          <p>Call us and we'll pass by your barbershop, so you can test them on the job first.</p>
         </div>
         <div className="ctaband__actions">
           <a className="btn btn--dark btn--lg" href={waLink()} target="_blank" rel="noreferrer">

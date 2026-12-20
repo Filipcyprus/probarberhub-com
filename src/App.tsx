@@ -24,6 +24,7 @@ import {
   ContactBlock,
   CtaBand,
   PerfumeBand,
+  WhyUs,
 } from './ui'
 import { ProductPage } from './ProductPage'
 
@@ -287,6 +288,7 @@ function Home() {
         </div>
       </section>
       <Featured />
+      <WhyUs />
       <PerfumeBand />
       <CtaBand />
     </>
