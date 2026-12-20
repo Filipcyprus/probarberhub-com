@@ -322,7 +322,7 @@ const reasons = [
   { k: '5-star customer service', v: 'Quick answers, honest advice and real help after you buy.' },
   { k: 'Call the owner', v: 'No call centre. You speak to the owner directly.' },
   { k: 'Always with you', v: 'We stay with you for spares, after-sales and anything you need.' },
-  { k: 'Contact us anytime', v: 'Call or send a WhatsApp message whenever it suits you.' },
+  { k: 'Call us anytime', v: 'Call or message whenever you need us. Just please respect sleeping hours.' },
 ]
 
 export function WhyUs() {

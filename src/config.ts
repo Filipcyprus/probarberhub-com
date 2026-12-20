@@ -22,7 +22,7 @@ export const config = {
 
   email: 'contact@rovra.cy',
   city: 'Nicosia, Cyprus',
-  hours: 'Mon–Fri 09:00–18:00 · Sat 09:00–14:00',
+  hours: 'Call anytime, just please respect sleeping hours',
 
   // Prefilled message used when a visitor taps a WhatsApp button.
   whatsappDefaultMessage:
