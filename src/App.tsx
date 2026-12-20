@@ -524,7 +524,7 @@ function Footer() {
         </div>
       </div>
       <div className="container footer__fine">
-        © {new Date().getFullYear()} {config.legalName}. ROVRA is a trademark of its respective owner.
+        © {new Date().getFullYear()} {config.legalName}, operated by {config.company}. ROVRA is a trademark of its respective owner.
         Independent authorised distributor for Cyprus.
       </div>
     </footer>

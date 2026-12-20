@@ -8,6 +8,7 @@ export const config = {
   brand: 'ROVRA',
   region: 'Cyprus',
   legalName: 'ROVRA Cyprus',
+  company: 'Altifil Holdings Ltd', // registered company behind the site
   tagline: 'Precision. Power. Performance.',
   role: 'Official Exclusive Distributor in Cyprus',
 
