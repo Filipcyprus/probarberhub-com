@@ -1019,3 +1019,8 @@ h1, h2, h3, h4 { text-transform: none; font-weight: 600; letter-spacing: -0.02em
 .announce__inner { flex-wrap: wrap; row-gap: 2px; }
 .announce__gr { font-weight: 700; color: var(--neon); }
 @media (max-width: 760px) { .greece__inner { grid-template-columns: minmax(0, 1fr); } .announce__sep { display: none; } }
+/* terms stay folded under the button, in small print */
+.greece__inner { grid-template-columns: minmax(0, 1fr); }
+.greece__terms { border: 0; border-radius: 0; padding: 0; margin-top: 14px; max-width: 560px; }
+.greece__terms summary { cursor: pointer; width: fit-content; font-size: 0.7rem; color: #a9a9a9; text-decoration: underline; }
+.greece__terms p { color: #bdbdbd; font-size: 0.72rem; margin: 8px 0 0; }

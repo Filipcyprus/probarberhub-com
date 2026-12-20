@@ -329,14 +329,14 @@ export function GreeceBand() {
           <a className="btn btn--neon btn--lg" href={waLink('delivery to Greece')} target="_blank" rel="noreferrer">
             <WhatsAppIcon className="btn__icon" /> Order to Greece
           </a>
-        </div>
-        <div className="greece__terms">
-          <h3>Shipping terms for Greece</h3>
-          <p>
-            If a parcel sent with BoxNow is lost, we can only refund up to €100 of its value, due to BoxNow’s
-            terms and conditions.
-          </p>
-          <p>Please consider this before placing an order worth more than €100.</p>
+          <details className="greece__terms">
+            <summary>Terms and conditions</summary>
+            <p>
+              If a parcel sent with BoxNow is lost, we can only refund up to €100 of its value, due to BoxNow’s
+              terms and conditions.
+            </p>
+            <p>Please consider this before placing an order worth more than €100.</p>
+          </details>
         </div>
       </div>
     </section>
