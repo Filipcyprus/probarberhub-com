@@ -3,7 +3,7 @@
 (function () {
   const root = document.getElementById('quote-root');
   let referralCodes = [];
-  fetch('data/referral-codes.json?v=50').then(r => r.json()).then(list => { referralCodes = list; }).catch(() => {});
+  fetch('data/referral-codes.json?v=60').then(r => r.json()).then(list => { referralCodes = list; }).catch(() => {});
 
   function findReferral(code) {
     const c = (code || '').trim().toUpperCase();
@@ -62,7 +62,7 @@
       const val = e.target.value.trim();
       if (!val) { status.textContent = ''; return; }
       const match = findReferral(val);
-      if (match) { status.textContent = `✓ Referred by ${match.ambassador}`; status.style.color = 'var(--brand, #E32227)'; }
+      if (match) { status.textContent = `✓ Referred by ${match.ambassador}`; status.style.color = 'var(--brand-ink)'; }
       else { status.textContent = '✗ Referral code doesn\'t exist'; status.style.color = '#c0392b'; }
     });
 
