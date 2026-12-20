@@ -14,6 +14,9 @@ jobs:
       - name: Checkout
         uses: actions/checkout@v4
 
+      - name: Build
+        run: npm ci && npm run build
+
       - name: Deploy to Namecheap via FTP
         uses: SamKirkland/FTP-Deploy-Action@v4.3.5
         with:
@@ -22,6 +25,7 @@ jobs:
           password: ${{ secrets.FTP_PASSWORD }}
           # the FTP account's own folder must be public_html, so upload straight into it
           server-dir: ./
+          local-dir: ./dist/
           exclude: |
             **/.git*
             **/.git*/**

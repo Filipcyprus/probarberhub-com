@@ -1,0 +1,336 @@
+import { useEffect, useRef, useState, type ReactNode } from 'react'
+import { Link } from 'react-router-dom'
+import { config, waLink, telLink } from './config'
+import { categories, type Product } from './data'
+import { WhatsAppIcon, PhoneIcon } from './icons'
+
+/* -------- Reveal on scroll -------- */
+export function Reveal({
+  children,
+  className = '',
+  delay = 0,
+  as = 'div',
+}: {
+  children: ReactNode
+  className?: string
+  delay?: number
+  as?: 'div' | 'li'
+}) {
+  const ref = useRef<HTMLDivElement | null>(null)
+  const [vis, setVis] = useState(false)
+  useEffect(() => {
+    const el = ref.current
+    if (!el) return
+    const io = new IntersectionObserver(
+      ([e]) => {
+        if (e.isIntersecting) {
+          setVis(true)
+          io.disconnect()
+        }
+      },
+      { threshold: 0.12 },
+    )
+    io.observe(el)
+    return () => io.disconnect()
+  }, [])
+  const Tag = as as any
+  return (
+    <Tag
+      ref={ref}
+      className={`reveal ${vis ? 'is-visible' : ''} ${className}`}
+      style={{ transitionDelay: `${delay}ms` }}
+    >
+      {children}
+    </Tag>
+  )
+}
+
+/* -------- Section heading -------- */
+export function SectionHead({
+  eyebrow,
+  title,
+  sub,
+  align = 'center',
+  light = false,
+}: {
+  eyebrow: string
+  title: string
+  sub?: string
+  align?: 'center' | 'left'
+  light?: boolean
+}) {
+  return (
+    <div className={`sec-head sec-head--${align} ${light ? 'sec-head--light' : ''}`}>
+      <span className="eyebrow eyebrow--green">{eyebrow}</span>
+      <h2>{title}</h2>
+      {sub && <p>{sub}</p>}
+    </div>
+  )
+}
+
+/* -------- Interior page header -------- */
+export function PageHero({
+  eyebrow,
+  title,
+  sub,
+}: {
+  eyebrow: string
+  title: string
+  sub?: string
+}) {
+  return (
+    <section className="pagehero">
+      <div className="pagehero__bg" aria-hidden="true" />
+      <div className="container pagehero__inner">
+        <span className="eyebrow eyebrow--green">{eyebrow}</span>
+        <h1>{title}</h1>
+        {sub && <p>{sub}</p>}
+      </div>
+    </section>
+  )
+}
+
+/* -------- Trust bar -------- */
+const trust = [
+  { k: '100% Authentic', v: 'Genuine ROVRA stock, sealed & warrantied' },
+  { k: 'Local Stock', v: 'Held in Cyprus for fast trade supply' },
+  { k: 'Trade Pricing', v: 'Wholesale terms shared privately' },
+  { k: 'Expert Support', v: 'Spares & after-sales, one message away' },
+]
+
+export function TrustBar() {
+  return (
+    <section className="trustbar">
+      <div className="container trustbar__grid">
+        {trust.map((t) => (
+          <div className="trustbar__item" key={t.k}>
+            <span className="trustbar__k">{t.k}</span>
+            <span className="trustbar__v">{t.v}</span>
+          </div>
+        ))}
+      </div>
+    </section>
+  )
+}
+
+/* -------- Category grid -------- */
+export function CategoryGrid({ dark = true }: { dark?: boolean }) {
+  return (
+    <div className="cats">
+      {categories.map((c, i) => (
+        <Reveal key={c.id} delay={i * 60}>
+          <Link to={`/products?category=${c.id}`} className={`cat ${dark ? '' : 'cat--light'}`}>
+            <div className="cat__media">
+              <img src={c.image} alt={c.name} loading="lazy" />
+            </div>
+            <div className="cat__label">
+              <h3>{c.name}</h3>
+              <span className="cat__arrow">→</span>
+            </div>
+          </Link>
+        </Reveal>
+      ))}
+    </div>
+  )
+}
+
+/* -------- Featured product -------- */
+const featuredSpecs = [
+  '10,000 RPM brushless motor',
+  'DLC-coated precision cutting blade',
+  'Long-run lithium battery',
+  'Fast USB-C charging',
+  'Fine-tune fade lever',
+]
+
+export function Featured() {
+  return (
+    <section className="featured">
+      <div className="container featured__inner">
+        <Reveal className="featured__media">
+          <img src="/img/products/clippers-supercut.jpg" alt="ROVRA Supercut Clipper" />
+        </Reveal>
+        <Reveal className="featured__body" delay={120}>
+          <span className="eyebrow eyebrow--green">Featured</span>
+          <h2 className="featured__title">Precision. Power. Performance.</h2>
+          <p className="featured__name">ROVRA Supercut Clipper — 10,000 RPM</p>
+          <p className="featured__desc">
+            The flagship fade machine. High-RPM power, a razor-fine blade and all-day battery,
+            available in black, yellow and lime finishes.
+          </p>
+          <ul className="featured__specs">
+            {featuredSpecs.map((s) => (
+              <li key={s}>
+                <span className="dot" />
+                {s}
+              </li>
+            ))}
+          </ul>
+          <div className="featured__actions">
+            <a
+              className="btn btn--neon btn--lg"
+              href={waLink('ROVRA Supercut Clipper')}
+              target="_blank"
+              rel="noreferrer"
+            >
+              <WhatsAppIcon className="btn__icon" /> Request availability
+            </a>
+            <a className="btn btn--outline-dark btn--lg" href={telLink()}>
+              <PhoneIcon className="btn__icon" /> {config.phoneDisplay}
+            </a>
+          </div>
+        </Reveal>
+      </div>
+    </section>
+  )
+}
+
+/* -------- Product card + grid -------- */
+export function ProductCard({ p }: { p: Product }) {
+  const cat = categories.find((c) => c.id === p.category)!
+  return (
+    <article className="prod-card">
+      <Link to={`/product/${p.id}`} className="prod-card__link">
+        <div className="prod-card__media">
+          <img src={p.image} alt={p.name} loading="lazy" />
+          <span className="prod-card__badge">{cat.name}</span>
+        </div>
+        <div className="prod-card__titlewrap">
+          <h3>{p.name}</h3>
+          <p className="prod-card__spec">{p.spec}</p>
+        </div>
+      </Link>
+      <div className="prod-card__body">
+        <p className="prod-card__desc">{p.description}</p>
+        <div className="prod-card__tags">
+          {p.tags.map((t) => (
+            <span className="tag" key={t}>
+              {t}
+            </span>
+          ))}
+        </div>
+        <div className="prod-card__actions">
+          <a className="btn btn--neon btn--sm" href={waLink(p.name)} target="_blank" rel="noreferrer">
+            <WhatsAppIcon className="btn__icon" /> Availability
+          </a>
+          <a className="btn btn--outline-dark btn--sm" href={telLink()}>
+            <PhoneIcon className="btn__icon" /> Call
+          </a>
+        </div>
+      </div>
+    </article>
+  )
+}
+
+export function ProductGrid({ items }: { items: Product[] }) {
+  return (
+    <div className="prod-grid">
+      {items.map((p, i) => (
+        <Reveal key={p.id} delay={(i % 3) * 80}>
+          <ProductCard p={p} />
+        </Reveal>
+      ))}
+    </div>
+  )
+}
+
+/* -------- Distributor perks -------- */
+const perks = [
+  {
+    title: 'Exclusive & official',
+    body: 'We are the sole authorised ROVRA distributor in Cyprus — every tool is genuine, sealed and backed by manufacturer warranty.',
+  },
+  {
+    title: 'Trade pricing',
+    body: 'Wholesale terms for barbershops, salons, academies and resellers. Prices are shared privately on request, never listed publicly.',
+  },
+  {
+    title: 'Local stock & fast supply',
+    body: 'Held in Cyprus for quick turnaround — no long waits or overseas shipping headaches for professionals who need tools now.',
+  },
+  {
+    title: 'Real support',
+    body: 'Spares, replacement blades and after-sales help from people who actually use the gear. One WhatsApp away.',
+  },
+]
+
+export function DistributorBlock() {
+  return (
+    <div className="container dist">
+      <div className="dist__intro">
+        <SectionHead
+          eyebrow="Why partner with us"
+          title="The official ROVRA channel in Cyprus"
+          sub="Built for professionals — supplied wholesale, priced privately, supported locally."
+          align="left"
+        />
+        <div className="dist__actions">
+          <a className="btn btn--neon btn--lg" href={waLink()} target="_blank" rel="noreferrer">
+            <WhatsAppIcon className="btn__icon" /> Open a trade account
+          </a>
+          <a className="btn btn--outline-dark btn--lg" href={telLink()}>
+            <PhoneIcon className="btn__icon" /> {config.phoneDisplay}
+          </a>
+        </div>
+      </div>
+      <div className="dist__grid">
+        {perks.map((p, i) => (
+          <Reveal key={p.title} delay={i * 80}>
+            <div className="perk">
+              <h3>{p.title}</h3>
+              <p>{p.body}</p>
+            </div>
+          </Reveal>
+        ))}
+      </div>
+    </div>
+  )
+}
+
+/* -------- Contact block -------- */
+export function ContactBlock() {
+  return (
+    <div className="contact">
+      <a className="contact__card contact__card--wa" href={waLink()} target="_blank" rel="noreferrer">
+        <WhatsAppIcon className="contact__icon" />
+        <span className="contact__label">WhatsApp</span>
+        <span className="contact__value">{config.phoneDisplay}</span>
+        <span className="contact__hint">Fastest — tap to message us</span>
+      </a>
+      <a className="contact__card" href={telLink()}>
+        <PhoneIcon className="contact__icon" />
+        <span className="contact__label">Call</span>
+        <span className="contact__value">{config.phoneDisplay}</span>
+        <span className="contact__hint">{config.hours}</span>
+      </a>
+      <a className="contact__card" href={`mailto:${config.email}`}>
+        <span className="contact__icon contact__icon--em">@</span>
+        <span className="contact__label">Email</span>
+        <span className="contact__value">{config.email}</span>
+        <span className="contact__hint">{config.city}</span>
+      </a>
+    </div>
+  )
+}
+
+/* -------- CTA band -------- */
+export function CtaBand() {
+  return (
+    <section className="ctaband">
+      <div className="container ctaband__inner">
+        <div>
+          <h2>Ready to stock ROVRA?</h2>
+          <p>Message us for availability, the full catalogue and trade terms in Cyprus.</p>
+        </div>
+        <div className="ctaband__actions">
+          <a className="btn btn--dark btn--lg" href={waLink()} target="_blank" rel="noreferrer">
+            <WhatsAppIcon className="btn__icon" /> WhatsApp us
+          </a>
+          <a className="btn btn--outline-ink btn--lg" href={telLink()}>
+            <PhoneIcon className="btn__icon" /> {config.phoneDisplay}
+          </a>
+        </div>
+      </div>
+    </section>
+  )
+}
