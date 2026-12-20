@@ -40,17 +40,13 @@ export interface Product {
 const img = (name: string) => `/img/products/${name}`
 const galleryFiles: Record<string, string[]> = {
   'clippers-elite': ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'],
-  'clippers-impact': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
   'clippers-pulse': ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'],
   'clippers-supercut': ['1.jpg', '2.png', '3.png', '4.jpg', '5.png'],
   'clippers-voron': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
-  'clippers-xclip': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
   'trimmers-elite': ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'],
-  'trimmers-impact': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
   'trimmers-pulse': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
   'trimmers-supercut': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
   'trimmers-voron': ['1.jpg', '2.jpg', '3.jpg', '4.jpg'],
-  'trimmers-xtrim': ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'],
   'shavers-pulse-single': ['1.png', '2.jpg'],
   'shavers-pulse-triple': ['1.png', '2.jpg', '3.jpeg'],
   'shavers-xshave': ['1.jpg', '2.jpg', '3.jpg', '4.jpg', '5.jpg'],
@@ -99,31 +95,6 @@ export const products: Product[] = [
     tags: ['Cordless', 'Charging stand'],
     image: img('clippers-elite.jpg'),
     images: gallery('clippers-elite', img('clippers-elite.jpg')),
-  },
-  {
-    id: 'clippers-impact',
-    name: 'ROVRA Impact Clipper',
-    category: 'clippers',
-    spec: '7,500 RPM · Rotary motor · Fade blade',
-    description:
-      'Built for long days: the Impact runs for about four hours on a charge. A quiet rotary motor turns a Fade blade, and the LED display shows how much battery is left.',
-    highlights: [
-      'Rotary motor, 7,500 RPM',
-      'Fade blade with 0-gap adjustment',
-      'About 4 hours of cutting per charge',
-      'LED battery display',
-      'Quiet running',
-    ],
-    specs: [
-      { label: 'Motor', value: 'Rotary, 7,500 RPM' },
-      { label: 'Blade', value: 'Fade, 0-gap adjustable' },
-      { label: 'Battery life', value: 'Approx. 240 min' },
-      { label: 'Charging time', value: '240 min' },
-      { label: 'Voltage', value: '100–240V, 50–60 Hz' },
-    ],
-    tags: ['Cordless', 'High-torque'],
-    image: img('clippers-impact.jpg'),
-    images: gallery('clippers-impact', img('clippers-impact.jpg')),
   },
   {
     id: 'clippers-pulse',
@@ -201,30 +172,6 @@ export const products: Product[] = [
     image: img('clippers-voron.jpg'),
     images: gallery('clippers-voron', img('clippers-voron.jpg')),
   },
-  {
-    id: 'clippers-xclip',
-    name: 'ROVRA X-Clip',
-    category: 'clippers',
-    spec: '7,200 RPM · Semi-fade blade · Digital display',
-    description:
-      'An all-rounder with a digital display. The fitted Semi-fade blade cuts cleanly, and a Fade UP+ replacement blade is included for more versatility.',
-    highlights: [
-      '7,200 RPM motor',
-      'Semi-fade blade fitted',
-      'Fade UP+ blade included',
-      'Digital display',
-      'About 3 hours per charge',
-    ],
-    specs: [
-      { label: 'Motor', value: 'Rotary, 7,200 RPM' },
-      { label: 'Blade', value: 'Semi-fade' },
-      { label: 'Battery life', value: 'Approx. 180 min' },
-      { label: 'Charging time', value: '180 min' },
-    ],
-    tags: ['Cordless', 'All-purpose'],
-    image: img('clippers-xclip.jpg'),
-    images: gallery('clippers-xclip', img('clippers-xclip.jpg')),
-  },
 
   // Trimmers
   {
@@ -251,30 +198,6 @@ export const products: Product[] = [
     tags: ['Cordless', 'Charging dock'],
     image: img('trimmers-elite.jpg'),
     images: gallery('trimmers-elite', img('trimmers-elite.jpg')),
-  },
-  {
-    id: 'trimmers-impact',
-    name: 'ROVRA Impact Trimmer',
-    category: 'trimmers',
-    spec: '7,900 RPM · T-Wide blade · LED display',
-    description:
-      'Four hours of cordless trimming for outlines and detail work, with a T-Wide blade, an extra Fade UP blade and an LED display.',
-    highlights: [
-      '7,900 RPM motor',
-      'T-Wide blade, plus a Fade UP blade',
-      'About 4 hours per charge',
-      'LED display',
-      'Charging stand',
-    ],
-    specs: [
-      { label: 'Motor', value: 'Rotary, 7,900 RPM' },
-      { label: 'Blade', value: 'T-Wide, 0-gap' },
-      { label: 'Battery life', value: 'Approx. 240 min' },
-      { label: 'Charging time', value: '240 min' },
-    ],
-    tags: ['Cordless', 'High-torque'],
-    image: img('trimmers-impact.jpg'),
-    images: gallery('trimmers-impact', img('trimmers-impact.jpg')),
   },
   {
     id: 'trimmers-pulse',
@@ -348,30 +271,6 @@ export const products: Product[] = [
     tags: ['Cordless', 'Precision tip'],
     image: img('trimmers-voron.jpg'),
     images: gallery('trimmers-voron', img('trimmers-voron.jpg')),
-  },
-  {
-    id: 'trimmers-xtrim',
-    name: 'ROVRA X-Trim',
-    category: 'trimmers',
-    spec: '6,500 RPM · T-Wide blade · 60 min charge',
-    description:
-      'A simple, quiet trimmer that is ready again after an hour on charge, with a T-Wide blade cutting from 0.0 mm.',
-    highlights: [
-      '6,500 RPM motor',
-      'T-Wide blade, 0.0 to 0.5 mm',
-      'Full charge in 60 minutes',
-      'LED battery indicator',
-    ],
-    specs: [
-      { label: 'Motor', value: 'Rotary, 6,500 RPM' },
-      { label: 'Blade', value: 'T-Wide' },
-      { label: 'Cutting length', value: '0.0 – 0.5 mm' },
-      { label: 'Battery life', value: 'Approx. 120 min' },
-      { label: 'Charging time', value: '60 min' },
-    ],
-    tags: ['Cordless', 'All-purpose'],
-    image: img('trimmers-xtrim.jpg'),
-    images: gallery('trimmers-xtrim', img('trimmers-xtrim.jpg')),
   },
 
   // Shavers
