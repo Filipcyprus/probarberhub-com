@@ -320,9 +320,9 @@ export function ContactBlock() {
 /* Why barbers buy from us */
 const reasons = [
   { k: '5-star customer service', v: 'Quick answers, honest advice and real help after you buy.' },
-  { k: 'Call the owner', v: 'No call centre. You speak to the owner directly.' },
+  { k: 'Call the owner', v: 'No call centre. Call the owner directly, at reasonable hours.' },
   { k: 'Always with you', v: 'We stay with you for spares, after-sales and anything you need.' },
-  { k: 'Call us anytime', v: 'Reach us by phone or WhatsApp. We kindly ask that calls be made at reasonable hours.' },
+  { k: 'WhatsApp anytime', v: 'Send a message whenever it suits you and we will get back to you.' },
 ]
 
 export function WhyUs() {
